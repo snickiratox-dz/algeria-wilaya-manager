@@ -84,7 +84,6 @@ R: Oui, ce plugin n'affecte que les donnees WooCommerce, pas le theme.
 - **Developpe par**: Snickiratox Dz
 - **Annee**: 2024-2026
 - **License**: GPLv3
-- **Site**: https://mbrothers.dz
 
 ## License
 
